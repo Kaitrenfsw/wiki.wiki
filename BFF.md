@@ -1,4 +1,4 @@
-Un BFF es un componente de sistemas que permite conectar API's con el Frontend de la aplicación de manera sencilla, manejando aquí las conexiones e interacciones del sistema. Muchas veces, el BFF puede actuar como un simple túnel por el cuál pasan consultas desde el Frontend de una aplicación hacia el Backend de una aplicación, pero permitiendo cambiar formatos de por medio, y haciendo que el frontend consulte hacia un sólo endpoint.
+Un BFF es un componente de sistemas que permite conectar API's con el Frontend de la aplicación de manera sencilla, manejando aquí las conexiones e interacciones del sistema. Muchas veces, el BFF puede actuar como un simple túnel por el cuál pasan consultas desde el Frontend hacia el Backend de una aplicación, pero permitiendo cambiar formatos de por medio, y haciendo que el frontend consulte hacia un sólo endpoint.
 En casos donde el Backend consiste en muchas API's o servicios (Caso de los microservicios) el BFF puede realizar consultas a dos servicios para luego unir esta información y entregar la información lista para ser desplegada hacia el Frontend.
 
 # **Ejemplo**
