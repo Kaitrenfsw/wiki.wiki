@@ -1,10 +1,10 @@
 Un BFF es un componente de sistemas que permite conectar API's con el Frontend de la aplicación de manera sencilla, manejando aquí las conexiones e interacciones del sistema. Muchas veces, el BFF puede actuar como un simple túnel por el cuál pasan consultas desde el Frontend de una aplicación hacia el Backend de una aplicación, pero permitiendo cambiar formatos de por medio, y haciendo que el frontend consulte hacia un sólo endpoint.
 En casos donde el Backend consiste en muchas API's o servicios (Caso de los microservicios) el BFF puede realizar consultas a dos servicios para luego unir esta información y entregar la información lista para ser desplegada hacia el Frontend.
 
-**Ejemplo**
+# **Ejemplo**
 Un sistema que tiene usuarios que están inscritos a cursos, donde usuarios viven en un servicio y cursos en otro, se debe, para mantener la consistencia de datos, consultar los alumnos de un curso. Muy probablemente, el servicio de Cursos mantiene la información de los alumnos que están inscritos en el curso, pero sólo conociendo sus id's, para mantener consistencia de datos, pero lo correcto es que el Frontend muestre los nombres de los alumnos. Para resolver este problema, existen dos posibilidades, la primera, es una consulta desde el servicio de Cursos hacia el servicio de Usuarios para obtener los nombres de los usuarios a los que corresponden los id's. solución no favorable, debido a que uno de los principios de los microservicios es evitar el acoplamiento. Por lo tanto, se opta por una segunda opción, que es consultar al servicio de Cursos, obtener los id's, consultar al servicio de Usuario con estos id's y obtener los nombres y luego pegar la información. 
 
 El Frontend es agnóstico a esto y debe no saber qué ocurre para que se obtengan estos nombres y el curso respectivo, es por esto, que el BFF se encarga de esta tarea y entrega al Frontend la información lista para ser desplegada.
 
-**Tecnología**
+# **Tecnología**
 Se deben usar tecnologías que sean muy rápidas, por lo cual se dejan de lado lenguajes de scrypting. Una de las principales tecnologías para trabajar un BFF es Node.
