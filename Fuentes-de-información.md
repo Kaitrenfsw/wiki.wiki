@@ -2,5 +2,7 @@
 
 * **infoQ**: https://www.infoq.com/ 
 * **The Hacker News**: https://thehackernews.com/
+* **Slashdot**: https://slashdot.com/
 * **SD Times**: https://sdtimes.com/
 * **Dzone**: https://dzone.com/
+* **Science Daily**:https://www.sciencedaily.com
