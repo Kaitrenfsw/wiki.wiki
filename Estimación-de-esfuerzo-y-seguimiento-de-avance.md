@@ -33,4 +33,5 @@ El propósito de tener estos tres elementos en cuenta, es que al tratarse de una
 Link al _Burn-up chart_ del proyecto **Kompaz**:
 
 _Ejemplo de un Burn-up chart:_
+
 ![Burn-up chart de ejemplo](http://www.clariostechnology.com/images/blog/burnupwithideal.png)
