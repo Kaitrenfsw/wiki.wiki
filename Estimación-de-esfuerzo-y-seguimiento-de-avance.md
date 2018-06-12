@@ -28,3 +28,9 @@ Como método de seguimiento del avance del proyecto, además de un monitoreo de 
 * **Avance estimado por Sprint:** Que corresponde al avance que se espera lograr con cada _Sprint_ medido en EP.
 * **Avance real por Sprint:** Que corresponde a la cantidad de EP avanzado con cada _Sprint_.
 
+El propósito de tener estos tres elementos en cuenta, es que al tratarse de una metodología ágil, las estimaciones pueden ir variando en el tiempo, por ejemplo, la **Proyección de esfuerzo total** puede cambiar si es que se agregan/cambian requerimientos e Historias de Usuario, o si se agregan/cambian entregables. Este modelo permite llevar control sobre la velocidad de avance y el porcentaje de completitud del proyecto.
+
+Link al _Burn-up chart_ del proyecto **Kompaz**:
+
+_Ejemplo de un Burn-up chart:_
+![Burn-up chart de ejemplo](http://www.clariostechnology.com/images/blog/burnupwithideal.png)
