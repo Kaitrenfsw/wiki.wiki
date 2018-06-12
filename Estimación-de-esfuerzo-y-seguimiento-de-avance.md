@@ -4,7 +4,7 @@ En **Kaitrén** estamos desarrollando el proyecto **Kompaz** utilizando metodolo
 
 Los _Effort Points_ estarán asociados con la estimación de horas requeridas para terminar cada tarea donde cada EP corresponde a aproximadamente 2 horas de trabajo. 
 
-# Planning Poker:
+### Planning Poker:
 
 Para estimar la cantidad de esfuerzo de las distintas tareas y por lo tanto también de cada _Sprint_, se usará una escala de Fibonacci modificada:
 * 1 EP: ~ 2 horas.
