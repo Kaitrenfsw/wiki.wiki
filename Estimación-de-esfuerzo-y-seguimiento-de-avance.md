@@ -7,6 +7,7 @@ Los _Effort Points_ estarán asociados con la estimación de horas requeridas pa
 ### Planning Poker:
 
 Para estimar la cantidad de esfuerzo de las distintas tareas y por lo tanto también de cada _Sprint_, se usará una escala de Fibonacci modificada:
+* 1/2 EP: ~ 1 hora.
 * 1 EP: ~ 2 horas.
 * 2 EP
 * 3 EP
