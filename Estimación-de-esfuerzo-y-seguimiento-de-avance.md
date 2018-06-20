@@ -36,3 +36,15 @@ Link al _Burn-up chart_ del proyecto **Kompaz**:
 _Ejemplo de un Burn-up chart:_
 
 ![Burn-up chart de ejemplo](http://www.clariostechnology.com/images/blog/burnupwithideal.png)
+
+## Effort Points en tareas:
+
+En la sección **Projects** de la organización **Kaitrén**, las tareas serán etiquetadas con su correspondiente costo de **EP**, esto a partir del **Sprint 5**.
+Cuando una tarjeta del _Product Backlog_ sea transformada a una _issue_, esta debe ser estimada antes de ser movida a la columna **To do** del _kanban_, esto con la finalidad de tener una idea del esfuerzo requerido por la actividad antes de asignarla y comenzar a realizarla.
+
+## Modificaciones al esfuerzo esperado:
+
+La estimación total inicial (de 194 **EP**) se realizó en base a las 18 Historias de Usuario definidas al comienzo del proyecto.
+Si durante alguno de los **Sprints** se agregan requerimientos, Historias de Usuario o tareas adicionales (asociadas al ramos de **Feria de Software**, por ejemplo), los **EP** estimados para estas tareas deben ser agregados al total y al esperado del correspondiente **Sprint**.
+
+Se debe destacar que el avance esperado por **Sprint** viene determinado por una distribución pareja de **EP** a lo largo del ciclo de vida del proyecto, lo que representa el avance promedio que se pretende lograr con cada iteración.
