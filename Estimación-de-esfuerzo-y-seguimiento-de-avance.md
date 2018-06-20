@@ -2,13 +2,13 @@
 
 En **Kaitrén** estamos desarrollando el proyecto **Kompaz** utilizando metodologías ágiles basadas en SCRUM, es por esto que se vuelve necesario establecer criterios adecuados de estimación de esfuerzo. Una medida clásica que se usa en este tipo de proyectos son los _Story Points_ (SP), asociados a la dificultad de llevar a cabo cada Historia de Usuario definida en el _Product Backlog_. Sin embargo, el proyecto **Kompaz** se está llevando a cabo en el contexto de la **Feria de Software 2018** de la UTFSM, por lo que además de las tareas productivas y de desarrollo, existen tareas asociadas a entregables y presentaciones solicitadas por profesores y ayudantes, es así que la media que se usará para estimar esfuerzo de todo tipo de tareas será definida como _Effort Points_ (EP).
 
-Los _Effort Points_ estarán asociados con la estimación de horas requeridas para terminar cada tarea donde cada EP corresponde a aproximadamente 2 horas de trabajo. 
+Los _Effort Points_ estarán asociados con la estimación de horas requeridas para terminar cada tarea donde cada EP corresponde a aproximadamente 4 horas de trabajo. 
 
 ### Planning Poker:
 
 Para estimar la cantidad de esfuerzo de las distintas tareas y por lo tanto también de cada _Sprint_, se usará una escala de Fibonacci modificada:
-* 1/2 EP: ~ 1 hora.
-* 1 EP: ~ 2 horas.
+* 1/2 EP: ~ 2 horas.
+* 1 EP: ~ 4 horas.
 * 2 EP
 * 3 EP
 * 5 EP
