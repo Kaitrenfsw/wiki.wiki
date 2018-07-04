@@ -12,9 +12,10 @@ Constará de 5 tipos de servicios:
 
 ## Cola de mensajes (RabbitMQ):
 
-# Mensajes desde servicios de **Recolección** hacia servicios de **Preprocesamiento**:
+### Mensajes desde servicios de **Recolección** hacia servicios de **Preprocesamiento**:
 
-`{
+``` 
+{
     "date": <date>,
     "doc_count": <number of documents>,
     "documents": [
@@ -24,10 +25,11 @@ Constará de 5 tipos de servicios:
             "site": <site url>,
             "site_name": <site name>,
             "published": <date>,
-            "main_image": <image_url>,
+            "main_image": <image url>,
             "text": "Lorem ipsum..."
         },
         ...
     ]
-}`
+} 
+```
 
