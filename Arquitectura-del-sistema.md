@@ -10,3 +10,24 @@ Constará de 5 tipos de servicios:
 
  ![](https://docs.google.com/drawings/d/e/2PACX-1vQVozHIRborYF3SvlcTyWhRfqZ839Z8Sja6xP1mNxLk0RoQHOHZnbZ1wPuahPKKGvcjEnS3gHnvvk0i/pub?w=1764&h=1404)
 
+## Cola de mensajes (RabbitMQ):
+
+# Mensajes desde servicios de **Recolección** hacia servicios de **Preprocesamiento**:
+
+`{
+    "date": <date>,
+    "doc_count": <number of documents>,
+    "documents": [
+        {
+            "title": <document title>,
+            "url": <document url>,
+            "site": <site url>,
+            "site_name": <site name>,
+            "published": <date>,
+            "main_image": <image_url>,
+            "text": "Lorem ipsum..."
+        },
+        ...
+    ]
+}`
+
