@@ -12,7 +12,9 @@ Constará de 5 tipos de servicios:
 
 ## Cola de mensajes (RabbitMQ):
 
-### Mensajes desde servicios de **Recolección** hacia servicios de **Preprocesamiento**:
+Dado que algunos de los servicios que componen la arquitectura de Kompaz se comunican de forma asíncrona, y considerando que algunos de estos servicios están basados en _Scripts_ se hace necesario establecer un intermediario que administre las comunicaciones entre estos. Es por esto que se establece un servicio de cola de mensajes mediante RabbitMQ, que permite que los servicios se comuniquen fácilmente, sin interrumpir sus procesos.
+
+Para mantener el concepto de reusabilidad y extensibilidad es necesario definir un estándar de formato para los mensajes. Así, el formato de los mensajes que fluye desde los servicios de **recolección** hacia los de **preprocesamiento** y los que pasan de estos a los de **procesamiento** es el siguiente: 
 
 ``` 
 {
