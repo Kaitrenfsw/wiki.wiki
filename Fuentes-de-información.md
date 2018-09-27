@@ -6,3 +6,5 @@
 * **SD Times**: https://sdtimes.com/
 * **Dzone**: https://dzone.com/
 * **Science Daily**:https://www.sciencedaily.com
+* **Netflix
+* **Riot
